@@ -1,0 +1,14 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Virtual envs
+.env/
+.venv/
+*.egg-info/
+
+# Data files (optional, if you don’t want to upload raw CSVs)
+data/
